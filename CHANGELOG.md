@@ -1,5 +1,9 @@
 # Changelog
 
+## [v0.0.6](https://github.com/monitoring-forge/saferio/compare/v0.0.5...v0.0.6) - 2027-01-02
+
+- Sync files with `monitoring-forge/github-common` by @monitoring-forge-files-sync-action[bot] in https://github.com/monitoring-forge/saferio/pull/32
+
 ## [v0.0.5](https://github.com/monitoring-forge/saferio/compare/v0.0.4...v0.0.5) - 2026-12-29
 
 - ci: bump Songmu/tagpr from 1.21.3 to 1.21.4 in the tagpr group by @dependabot[bot] in https://github.com/monitoring-forge/saferio/pull/24
